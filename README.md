@@ -1,5 +1,7 @@
 # Hyytiälä SMEAR II · Atmospheric & Ecosystem Time-Series Analysis
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Language](https://img.shields.io/badge/language-Python-3776AB)](https://github.com/t17848384-cell/hyytiala-smear-analysis) [![Last commit](https://img.shields.io/github/last-commit/t17848384-cell/hyytiala-smear-analysis)](https://github.com/t17848384-cell/hyytiala-smear-analysis/commits) [![Website](https://img.shields.io/badge/website-yizhiqianxingzhe.me-38d6f5)](https://yizhiqianxingzhe.me)
+
 Time-series data cleaning, statistical modeling, and publication-quality visualization of 30-minute observational records from the **SMEAR II boreal forest station (Hyytiälä, Finland)**.
 
 基于芬兰 **Hyytiälä SMEAR II** 寒温带森林观测站 30 分钟分辨率实测数据的时间序列清洗、统计回归与可视化分析项目。
